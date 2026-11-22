@@ -1185,82 +1185,163 @@
   .pdp {
     display: flex !important;
     flex-direction: column !important;
-    padding: 0 !important;
-    gap: 24px !important;
-    box-sizing: border-box;
+    padding: 0 0 calc(40px + env(safe-area-inset-bottom, 0px)) !important;
+    gap: 20px !important;
+    box-sizing: border-box !important;
+    max-width: 100% !important;
   }
 
   .pdp-gallery {
     display: flex !important;
-    overflow-x: auto !important;
-    scroll-snap-type: x mandatory !important;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    gap: 10px !important;
-    padding: 0 var(--gutter) !important;
+    flex-direction: column !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+    scroll-snap-type: none !important;
+    gap: 6px !important;
+    row-gap: 6px !important;
+    column-gap: 0 !important;
+    padding: 0 !important;
     margin: 0 !important;
     width: 100% !important;
-    box-sizing: border-box;
+    background: #ffffff !important;
+    box-sizing: border-box !important;
   }
 
   .pdp-gallery::-webkit-scrollbar {
-    display: none;
+    display: none !important;
   }
 
-  .pdp-gallery figure {
-    flex: 0 0 85% !important;
-    scroll-snap-align: center !important;
+  .pdp-fig {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
     aspect-ratio: 3 / 4 !important;
+    height: auto !important;
+    max-height: none !important;
+    background: #ffffff !important;
+    display: block !important;
     margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
   }
 
-  .pdp-gallery figure:first-child {
-    grid-column: auto !important;
-    aspect-ratio: 3 / 4 !important;
+  .pdp-gallery > .pdp-fig:first-child {
+    margin-top: 0 !important;
+    width: 100% !important;
+    margin-right: 0 !important;
+  }
+
+  .pdp-fig img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    vertical-align: top !important;
+    opacity: 1 !important;
+  }
+
+  .pdp-fig img.contain {
+    object-fit: contain !important;
+    object-position: center center !important;
   }
 
   .pdp-info {
     position: static !important;
-    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+    overscroll-behavior: auto !important;
+    max-width: 100% !important;
+    width: 100% !important;
     padding: 0 var(--gutter) !important;
     top: auto !important;
-    box-sizing: border-box;
+    box-sizing: border-box !important;
   }
 
-  .pdp-info h1 {
-    font-size: clamp(30px, 8vw, 42px) !important;
-    line-height: 1.05 !important;
-    margin: 0 0 12px !important;
+  .pdp-title {
+    font-size: 14px !important;
+    margin: 0 0 6px 0 !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    line-height: 1.3 !important;
   }
 
   .pdp-price {
-    font-size: 18px !important;
-    margin-bottom: 24px !important;
+    font-size: 15px !important;
+    margin: 0 0 6px 0 !important;
+    font-weight: 700 !important;
   }
 
-  .sizes {
+  .pdp-ship-note {
+    font-size: 11px !important;
+    margin: 0 0 18px 0 !important;
+  }
+
+  .pdp-color-label {
+    font-size: 11px !important;
+    margin: 0 0 10px 0 !important;
+  }
+
+  .pdp-swatches {
+    display: grid !important;
     grid-template-columns: repeat(4, 1fr) !important;
     gap: 8px !important;
-    margin-bottom: 24px !important;
+    margin: 0 0 18px 0 !important;
   }
 
-  .sizes button {
-    min-height: 48px !important;
+  .pdp-swatch {
     min-width: 44px !important;
-    font-size: 14px !important;
-    font-weight: 500 !important;
+    min-height: 44px !important;
   }
 
-  .pdp-add {
-    position: sticky !important;
-    bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
-    z-index: 25 !important;
-    min-height: 52px !important;
-    font-size: 13px !important;
-    font-weight: 600 !important;
-    letter-spacing: 0.16em !important;
+  .pdp-sizes-grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, 1fr) !important;
+    gap: 6px !important;
+    margin: 0 0 12px 0 !important;
+  }
+
+  .pdp-size-btn {
+    min-height: 44px !important;
+    height: 44px !important;
+    font-size: 12px !important;
+    min-width: 44px !important;
+  }
+
+  .pdp-fit-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin: 0 0 16px 0 !important;
+  }
+
+  .pdp-add-btn {
+    position: static !important;
     width: 100% !important;
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22) !important;
+    min-height: 48px !important;
+    height: 48px !important;
+    font-size: 12px !important;
+    box-shadow: none !important;
+    margin: 0 0 6px 0 !important;
+  }
+
+  .pdp-bottom-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding-top: 4px !important;
   }
 
   /* ---------- Lookbook 10 ---------- */
