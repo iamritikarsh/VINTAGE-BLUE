@@ -580,6 +580,28 @@ body.h2dark .nav.solid {
   min-height: 16px;
   margin: 0 0 8px 0;
 }
+.pdp-desc {
+  color: var(--ink-soft);
+  margin: 16px 0 24px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.pdp-details {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  border-top: 1px solid var(--line);
+}
+.pdp-details li {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.pdp-details li span:first-child {
+  color: var(--ink-soft);
+}
 .pdp-bottom-row {
   display: flex;
   justify-content: space-between;
