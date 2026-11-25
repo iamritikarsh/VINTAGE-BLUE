@@ -344,20 +344,29 @@ body.h2dark .nav.solid {
 .uy-cap span { color: var(--g-soft); }
 
 /* ---------- Product Detail Page (PDP) ---------- */
+:root {
+  --pdp-frame-h: min(calc(100svh - var(--header-height, 64px) - 36px), 860px);
+  --pdp-frame-w: calc(var(--pdp-frame-h) * 3 / 4);
+}
+
 .pdp {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(340px, 420px);
-  gap: clamp(32px, 4vw, 64px);
-  max-width: 1400px;
+  grid-template-columns: minmax(0, var(--pdp-frame-w)) minmax(420px, 480px);
+  justify-content: center;
+  column-gap: clamp(40px, 5.2vw, 76px);
+  row-gap: 32px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 16px var(--gutter) 80px;
   align-items: start;
+  box-sizing: border-box;
 }
 .pdp-gallery {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  width: 100%;
+  width: var(--pdp-frame-w);
+  max-width: 100%;
   background: #ffffff;
   margin: 0;
   padding: 0;
@@ -379,9 +388,9 @@ body.h2dark .nav.solid {
 
   /* Uniform 3:4 frame sizing */
   aspect-ratio: 3 / 4;
-  width: min(calc((100svh - var(--header-height, 64px) - 36px) * 3 / 4), 100%);
+  width: 100%;
   height: auto;
-  max-height: calc(100svh - var(--header-height, 64px) - 36px);
+  max-height: var(--pdp-frame-h);
   display: block;
 }
 .pdp-fig img {
@@ -413,7 +422,8 @@ body.h2dark .nav.solid {
   overscroll-behavior: contain;
   scrollbar-width: none;
   align-self: start;
-  max-width: 420px;
+  width: 100%;
+  max-width: 480px;
   padding: 16px 0 32px;
   box-sizing: border-box;
 }
@@ -1032,6 +1042,56 @@ body.h2dark .cf-map-card { box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4); border: 1
   .cx4 { grid-template-columns: 1fr; }
   .ct2, .ct2-cards, .ct2-two { grid-template-columns: 1fr; }
   .ct2-img { min-height: 60vh; }
+}
+
+/* Tablet PDP optimization (769px to 1024px) */
+@media (min-width: 881px) and (max-width: 1024px) {
+  :root {
+    --pdp-frame-h: min(calc(100svh - var(--header-height, 64px) - 36px), 660px);
+    --pdp-frame-w: min(calc(var(--pdp-frame-h) * 3 / 4), 46vw);
+  }
+  .pdp {
+    grid-template-columns: minmax(0, var(--pdp-frame-w)) minmax(360px, 420px);
+    column-gap: clamp(24px, 3.5vw, 40px);
+    padding: 16px var(--gutter) 60px;
+  }
+  .pdp-gallery {
+    width: var(--pdp-frame-w);
+    max-width: 100%;
+  }
+  .pdp-info {
+    max-width: 420px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 880px) {
+  .pdp {
+    grid-template-columns: 1fr;
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 16px var(--gutter) 60px;
+    row-gap: 28px;
+  }
+  .pdp-gallery {
+    width: 100%;
+    align-items: center;
+  }
+  .pdp-fig {
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    max-height: calc(100svh - var(--header-height, 64px) - 36px);
+  }
+  .pdp-info {
+    position: static;
+    height: auto;
+    max-height: none;
+    overflow-y: visible;
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+  }
 }
 
 @media (max-width: 760px) {

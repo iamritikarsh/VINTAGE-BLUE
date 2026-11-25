@@ -1,0 +1,402 @@
+/* ==========================================================================
+   VINTAGE BLUE — INFORMATIONAL PAGES STYLESHEET
+   Strictly scoped to .info-page to prevent any interference with other pages.
+   Adheres to the brand's aesthetic: Inter, hairline borders, square corners,
+   cream background, near-black ink, zero icons or rounded corners.
+   ========================================================================== */
+
+/* ---------- Container & Layout ---------- */
+.info-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px var(--gutter, 24px) 100px;
+  box-sizing: border-box;
+  background: var(--g-page, #fcfaf6);
+  color: var(--g-ink, #141414);
+  font-family: var(--sans, "Inter", "Helvetica Neue", sans-serif);
+  min-height: 70vh;
+}
+
+/* ---------- Header & Intro ---------- */
+.info-page-header {
+  margin-bottom: 36px;
+}
+
+.info-page-title {
+  margin: 0 0 12px;
+  font-family: inherit;
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  color: var(--g-ink, #141414);
+}
+
+.info-page-intro {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--g-soft, rgba(20, 20, 20, 0.6));
+  max-width: 60ch;
+}
+
+/* ---------- Editorial Two-Column Sections ---------- */
+.info-sec {
+  display: flex;
+  gap: clamp(24px, 4vw, 56px);
+  padding: 32px 0;
+  border-top: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+  box-sizing: border-box;
+}
+
+.info-sec:first-of-type {
+  border-top: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+}
+
+.info-sec-label {
+  width: 170px;
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--g-ink, #141414);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.info-sec-content {
+  flex: 1;
+  min-width: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--g-soft, rgba(20, 20, 20, 0.6));
+}
+
+.info-sec-content p {
+  margin: 0 0 14px;
+}
+
+.info-sec-content p:last-child {
+  margin-bottom: 0;
+}
+
+.info-sec-content strong {
+  color: var(--g-ink, #141414);
+  font-weight: 500;
+}
+
+/* Numbered / Bulleted Steps in Brand Voice */
+.info-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.info-steps li {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.info-steps strong {
+  display: inline-block;
+  color: var(--g-ink, #141414);
+  font-weight: 500;
+}
+
+/* ---------- Accessible Minimal Accordion ---------- */
+.info-acc {
+  display: grid;
+  border-top: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+  margin-top: 8px;
+  width: 100%;
+}
+
+.info-acc-item {
+  border-bottom: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+}
+
+.info-acc-trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  background: transparent;
+  border: 0;
+  color: var(--g-ink, #141414);
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  min-height: 48px;
+  transition: color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.info-acc-trigger:hover {
+  color: #000000;
+}
+
+.info-acc-trigger:focus-visible {
+  outline: 1.5px solid var(--g-ink, #141414);
+  outline-offset: 3px;
+}
+
+.info-acc-q {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-acc-icon {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--g-ink, #141414);
+  transition: transform 0.25s ease;
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.info-acc-trigger[aria-expanded="true"] .info-acc-icon {
+  transform: rotate(45deg);
+}
+
+.info-acc-panel {
+  padding: 0 0 20px 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--g-soft, rgba(20, 20, 20, 0.6));
+  animation: infoFade 0.2s ease;
+}
+
+.info-acc-panel[hidden] {
+  display: none;
+}
+
+.info-acc-panel p {
+  margin: 0;
+}
+
+@keyframes infoFade {
+  from { opacity: 0; transform: translateY(-3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Size Guide Tables ---------- */
+.info-table-wrap {
+  margin: 16px 0 32px;
+}
+
+.info-table-header {
+  margin-bottom: 12px;
+}
+
+.info-table-title {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--g-ink, #141414);
+  margin: 0 0 4px;
+}
+
+.info-table-note {
+  font-size: 12px;
+  color: var(--g-soft, rgba(20, 20, 20, 0.6));
+  margin: 0;
+  line-height: 1.5;
+}
+
+.info-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+  background: #ffffff;
+  position: relative;
+}
+
+.info-table-scroll:focus-visible {
+  outline: 1.5px solid var(--g-ink, #141414);
+  outline-offset: 2px;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.info-table th,
+.info-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+  font-variant-numeric: tabular-nums;
+  box-sizing: border-box;
+}
+
+.info-table thead th {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--g-ink, #141414);
+  background: var(--g-page, #fcfaf6);
+  border-bottom: 1px solid rgba(20, 20, 20, 0.22);
+}
+
+.info-table tbody tr:last-child td,
+.info-table tbody tr:last-child th {
+  border-bottom: 0;
+}
+
+/* Sticky First Column on Mobile / Scroll */
+.info-table th:first-child,
+.info-table td:first-child {
+  position: sticky;
+  left: 0;
+  background: #ffffff;
+  z-index: 2;
+  border-right: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+  font-weight: 600;
+  color: var(--g-ink, #141414);
+}
+
+.info-table thead th:first-child {
+  background: var(--g-page, #fcfaf6);
+  z-index: 3;
+}
+
+/* Fit Guide Details */
+.info-fit-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.info-fit-item {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.info-fit-name {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--g-ink, #141414);
+}
+
+.info-fit-desc {
+  color: var(--g-soft, rgba(20, 20, 20, 0.6));
+}
+
+/* Group headings for general FAQs */
+.info-faq-group {
+  margin-bottom: 28px;
+}
+
+.info-faq-group-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--g-ink, #141414);
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--g-ink, #141414);
+}
+
+/* ---------- Bottom Cross-Navigation Links ---------- */
+.info-cross-links {
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line, rgba(20, 20, 20, 0.14));
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-cross-title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--g-soft, rgba(20, 20, 20, 0.6));
+}
+
+.info-cross-list {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.info-cross-list a {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--g-ink, #141414);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info-cross-list a:hover {
+  opacity: 0.7;
+}
+
+/* ---------- Mobile Adaptations (<=768px) ---------- */
+@media (max-width: 768px) {
+  .info-page {
+    padding: 24px var(--gutter, 20px) 64px;
+  }
+
+  .info-sec {
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px 0;
+  }
+
+  .info-sec-label {
+    width: 100%;
+  }
+
+  .info-acc-trigger {
+    padding: 16px 0;
+    font-size: 14px;
+  }
+
+  .info-cross-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .info-cross-list a {
+    min-height: 44px;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .info-acc-icon,
+  .info-acc-panel {
+    transition: none !important;
+    animation: none !important;
+  }
+}
