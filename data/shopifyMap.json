@@ -16,7 +16,7 @@
     ],
     "color": "Mouse",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2625,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989634646110",
       "32": "gid://shopify/ProductVariant/67989634678878",
@@ -45,7 +45,7 @@
     ],
     "color": "Black",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2625,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989634908254",
       "32": "gid://shopify/ProductVariant/67989634941022",
@@ -74,7 +74,7 @@
     ],
     "color": "Dark Grey",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2625,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989635170398",
       "32": "gid://shopify/ProductVariant/67989635203166",
@@ -103,7 +103,7 @@
     ],
     "color": "Stone",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989638119518",
       "32": "gid://shopify/ProductVariant/67989638152286",
@@ -132,7 +132,7 @@
     ],
     "color": "Light Olive",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2625,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989635694686",
       "32": "gid://shopify/ProductVariant/67989635727454",
@@ -161,7 +161,7 @@
     ],
     "color": "Cream",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2625,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989635956830",
       "32": "gid://shopify/ProductVariant/67989635989598",
@@ -190,7 +190,7 @@
     ],
     "color": "Black",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989636218974",
       "32": "gid://shopify/ProductVariant/67989636251742",
@@ -219,7 +219,7 @@
     ],
     "color": "Grey",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989636481118",
       "32": "gid://shopify/ProductVariant/67989636513886",
@@ -248,7 +248,7 @@
     ],
     "color": "Coffee",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989637070942",
       "32": "gid://shopify/ProductVariant/67989637103710",
@@ -277,7 +277,7 @@
     ],
     "color": "Cream",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989636776030",
       "32": "gid://shopify/ProductVariant/67989636808798",
@@ -306,7 +306,7 @@
     ],
     "color": "Navy",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989637333086",
       "32": "gid://shopify/ProductVariant/67989637365854",
@@ -335,7 +335,7 @@
     ],
     "color": "Olive",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2625,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989635432542",
       "32": "gid://shopify/ProductVariant/67989635465310",
@@ -364,7 +364,7 @@
     ],
     "color": "Khaki",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989637595230",
       "32": "gid://shopify/ProductVariant/67989637627998",
@@ -393,7 +393,7 @@
     ],
     "color": "Olive",
     "type": "Comfort Cargo",
-    "price": 1899,
+    "price": 2495,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989637857374",
       "32": "gid://shopify/ProductVariant/67989637890142",
@@ -422,7 +422,7 @@
     ],
     "color": "Light Grey",
     "type": "Light Weight Pant",
-    "price": 1699,
+    "price": 1395,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989638414430",
       "32": "gid://shopify/ProductVariant/67989638447198",
@@ -451,7 +451,7 @@
     ],
     "color": "Khaki",
     "type": "Light Weight Pant",
-    "price": 1699,
+    "price": 1395,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989638709342",
       "32": "gid://shopify/ProductVariant/67989638742110",
@@ -480,7 +480,7 @@
     ],
     "color": "Cream",
     "type": "Light Weight Pant",
-    "price": 1699,
+    "price": 1395,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989638971486",
       "32": "gid://shopify/ProductVariant/67989639004254",
@@ -509,7 +509,7 @@
     ],
     "color": "Navy",
     "type": "Light Weight Pant",
-    "price": 1699,
+    "price": 1395,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989639233630",
       "32": "gid://shopify/ProductVariant/67989639266398",
@@ -538,7 +538,7 @@
     ],
     "color": "Pista",
     "type": "Light Weight Pant",
-    "price": 1699,
+    "price": 1395,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989639528542",
       "32": "gid://shopify/ProductVariant/67989639561310",
@@ -567,7 +567,7 @@
     ],
     "color": "Black",
     "type": "Heavy Pant",
-    "price": 1699,
+    "price": 1795,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989639823454",
       "32": "gid://shopify/ProductVariant/67989639856222",
@@ -596,7 +596,7 @@
     ],
     "color": "Olive",
     "type": "Heavy Pant",
-    "price": 1699,
+    "price": 1795,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989640085598",
       "32": "gid://shopify/ProductVariant/67989640118366",
@@ -654,7 +654,7 @@
     ],
     "color": "Black",
     "type": "Comfort Pant",
-    "price": 1699,
+    "price": 1595,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989640609886",
       "32": "gid://shopify/ProductVariant/67989640642654",
@@ -683,7 +683,7 @@
     ],
     "color": "Beige",
     "type": "Comfort Pant",
-    "price": 1699,
+    "price": 1595,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989640872030",
       "32": "gid://shopify/ProductVariant/67989640904798",
@@ -712,7 +712,7 @@
     ],
     "color": "Khaki",
     "type": "Comfort Pant",
-    "price": 1699,
+    "price": 1595,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989641134174",
       "32": "gid://shopify/ProductVariant/67989641166942",
@@ -739,7 +739,7 @@
     ],
     "color": "Beige",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2295,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989641429086",
       "M": "gid://shopify/ProductVariant/67989641461854",
@@ -764,7 +764,7 @@
     ],
     "color": "Navy",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989645394014",
       "M": "gid://shopify/ProductVariant/67989645426782",
@@ -789,7 +789,7 @@
     ],
     "color": "Olive",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2295,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989641953374",
       "M": "gid://shopify/ProductVariant/67989641986142",
@@ -814,7 +814,7 @@
     ],
     "color": "Black",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 2495,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989642149982",
       "M": "gid://shopify/ProductVariant/67989642182750",
@@ -839,7 +839,7 @@
     ],
     "color": "Ice Berg",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 1995,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989642346590",
       "M": "gid://shopify/ProductVariant/67989642379358",
@@ -864,7 +864,7 @@
     ],
     "color": "Black",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989642543198",
       "M": "gid://shopify/ProductVariant/67989642575966",
@@ -889,7 +889,7 @@
     ],
     "color": "Blue Ocean",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 2095,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989642739806",
       "M": "gid://shopify/ProductVariant/67989642772574",
@@ -914,7 +914,7 @@
     ],
     "color": "Fawn",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989644804190",
       "M": "gid://shopify/ProductVariant/67989644836958",
@@ -939,7 +939,7 @@
     ],
     "color": "Icy Blue",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 1995,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989643165790",
       "M": "gid://shopify/ProductVariant/67989643198558",
@@ -964,7 +964,7 @@
     ],
     "color": "Washed Blue",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 1895,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989643362398",
       "M": "gid://shopify/ProductVariant/67989643395166",
@@ -989,7 +989,7 @@
     ],
     "color": "Black",
     "type": "Corduroy Shirt With Fleece",
-    "price": 1499,
+    "price": 2595,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989643591774",
       "M": "gid://shopify/ProductVariant/67989643624542",
@@ -1014,7 +1014,7 @@
     ],
     "color": "Beige",
     "type": "Corduroy Shirt With Fleece",
-    "price": 1499,
+    "price": 2595,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989643821150",
       "M": "gid://shopify/ProductVariant/67989643853918",
@@ -1039,7 +1039,7 @@
     ],
     "color": "Wine",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989645000798",
       "M": "gid://shopify/ProductVariant/67989645033566",
@@ -1064,7 +1064,7 @@
     ],
     "color": "Navy",
     "type": "Corduroy Shirt With Fleece",
-    "price": 1499,
+    "price": 2595,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989644214366",
       "M": "gid://shopify/ProductVariant/67989644247134",
@@ -1089,7 +1089,7 @@
     ],
     "color": "Wine",
     "type": "Corduroy Shirt With Fleece",
-    "price": 1499,
+    "price": 2595,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989644410974",
       "M": "gid://shopify/ProductVariant/67989644443742",
@@ -1114,7 +1114,7 @@
     ],
     "color": "Olive",
     "type": "Corduroy Shirt With Fleece",
-    "price": 1499,
+    "price": 2595,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989644607582",
       "M": "gid://shopify/ProductVariant/67989644640350",
@@ -1139,7 +1139,7 @@
     ],
     "color": "Dark Blue",
     "type": "Denim Shirt",
-    "price": 1499,
+    "price": 1995,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989642936414",
       "M": "gid://shopify/ProductVariant/67989642969182",
@@ -1164,7 +1164,7 @@
     ],
     "color": "Fawn",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2295,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989641625694",
       "M": "gid://shopify/ProductVariant/67989641658462",
@@ -1189,7 +1189,7 @@
     ],
     "color": "Black",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989645197406",
       "M": "gid://shopify/ProductVariant/67989645230174",
@@ -1214,7 +1214,7 @@
     ],
     "color": "Brown",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989645623390",
       "M": "gid://shopify/ProductVariant/67989645656158",
@@ -1239,7 +1239,7 @@
     ],
     "color": "Brown",
     "type": "Corduroy Shirt With Fleece",
-    "price": 1499,
+    "price": 2595,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989644017758",
       "M": "gid://shopify/ProductVariant/67989644050526",
@@ -1264,7 +1264,7 @@
     ],
     "color": "Olive",
     "type": "Corduroy Shirt",
-    "price": 1499,
+    "price": 2195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989645852766",
       "M": "gid://shopify/ProductVariant/67989645885534",
@@ -1290,7 +1290,7 @@
     ],
     "color": "Brown",
     "type": "Corduroy Jacket",
-    "price": 3299,
+    "price": 3695,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989646049374",
       "M": "gid://shopify/ProductVariant/67989646082142",
@@ -1317,7 +1317,7 @@
     ],
     "color": "Black",
     "type": "Corduroy Jacket",
-    "price": 3299,
+    "price": 3695,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989646278750",
       "M": "gid://shopify/ProductVariant/67989646311518",
@@ -1344,7 +1344,7 @@
     ],
     "color": "Olive",
     "type": "Corduroy Jacket",
-    "price": 3299,
+    "price": 3695,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989646508126",
       "M": "gid://shopify/ProductVariant/67989646540894",
@@ -1371,7 +1371,7 @@
     ],
     "color": "Dark Blue",
     "type": "Denim Fur Jacket",
-    "price": 3299,
+    "price": 3095,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989646737502",
       "M": "gid://shopify/ProductVariant/67989646770270",
@@ -1398,7 +1398,7 @@
     ],
     "color": "Blue Skin",
     "type": "Denim Fur Jacket",
-    "price": 3299,
+    "price": 3195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989646966878",
       "M": "gid://shopify/ProductVariant/67989646999646",
@@ -1425,7 +1425,7 @@
     ],
     "color": "Moon Light",
     "type": "Denim Fleece Jacket",
-    "price": 3299,
+    "price": 3195,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989647196254",
       "M": "gid://shopify/ProductVariant/67989647229022",
@@ -1452,7 +1452,7 @@
     ],
     "color": "Coal Grey",
     "type": "Denim Jacket",
-    "price": 3299,
+    "price": 2625,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989647425630",
       "M": "gid://shopify/ProductVariant/67989647458398",
@@ -1479,7 +1479,7 @@
     ],
     "color": "Tinted Blue",
     "type": "Denim Jacket",
-    "price": 3299,
+    "price": 2625,
     "shopifyVariantIds": {
       "S": "gid://shopify/ProductVariant/67989647655006",
       "M": "gid://shopify/ProductVariant/67989647687774",
@@ -1507,7 +1507,7 @@
     ],
     "color": "Dark Blue",
     "type": "Hulk",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989654110302",
       "32": "gid://shopify/ProductVariant/67989654143070",
@@ -1536,7 +1536,7 @@
     ],
     "color": "Ice Berg",
     "type": "Jazz",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989652209758",
       "32": "gid://shopify/ProductVariant/67989652242526",
@@ -1565,7 +1565,7 @@
     ],
     "color": "Light Blue",
     "type": "Jazz With Fleece",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989655421022",
       "32": "gid://shopify/ProductVariant/67989655453790",
@@ -1594,7 +1594,7 @@
     ],
     "color": "Dark Blue",
     "type": "Jazz",
-    "price": 2199,
+    "price": 2095,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989651161182",
       "32": "gid://shopify/ProductVariant/67989651193950",
@@ -1623,7 +1623,7 @@
     ],
     "color": "Tinted Indigo",
     "type": "Jazz",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989651685470",
       "32": "gid://shopify/ProductVariant/67989651718238",
@@ -1652,7 +1652,7 @@
     ],
     "color": "Tinted Indigo",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989650309214",
       "32": "gid://shopify/ProductVariant/67989650341982",
@@ -1681,7 +1681,7 @@
     ],
     "color": "Raw Wash",
     "type": "Jazz",
-    "price": 2199,
+    "price": 2095,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989651423326",
       "32": "gid://shopify/ProductVariant/67989651456094",
@@ -1710,7 +1710,7 @@
     ],
     "color": "Marvin Blue",
     "type": "Jazz With Fleece",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989655158878",
       "32": "gid://shopify/ProductVariant/67989655191646",
@@ -1739,7 +1739,7 @@
     ],
     "color": "Mid Blue",
     "type": "Hulk",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989653291102",
       "32": "gid://shopify/ProductVariant/67989653323870",
@@ -1768,7 +1768,7 @@
     ],
     "color": "Grey",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2195,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989649260638",
       "32": "gid://shopify/ProductVariant/67989649293406",
@@ -1797,7 +1797,7 @@
     ],
     "color": "Blue Ridge",
     "type": "Jazz With Fleece",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989654896734",
       "32": "gid://shopify/ProductVariant/67989654929502",
@@ -1826,7 +1826,7 @@
     ],
     "color": "Dark Indigo",
     "type": "Rock",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989652996190",
       "32": "gid://shopify/ProductVariant/67989653028958",
@@ -1855,7 +1855,7 @@
     ],
     "color": "Dark Navy",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989650604126",
       "32": "gid://shopify/ProductVariant/67989650636894",
@@ -1884,7 +1884,7 @@
     ],
     "color": "Black",
     "type": "Jazz",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989651947614",
       "32": "gid://shopify/ProductVariant/67989651980382",
@@ -1913,7 +1913,7 @@
     ],
     "color": "Dark Indigo",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989649784926",
       "32": "gid://shopify/ProductVariant/67989649817694",
@@ -1942,7 +1942,7 @@
     ],
     "color": "Raw Wash",
     "type": "Rock",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989652471902",
       "32": "gid://shopify/ProductVariant/67989652504670",
@@ -2000,7 +2000,7 @@
     ],
     "color": "Navy",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2195,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989648736350",
       "32": "gid://shopify/ProductVariant/67989648769118",
@@ -2029,7 +2029,7 @@
     ],
     "color": "Black",
     "type": "Joggers",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989647917150",
       "32": "gid://shopify/ProductVariant/67989647949918",
@@ -2058,7 +2058,7 @@
     ],
     "color": "Grease Black",
     "type": "Jazz With Fleece",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989654634590",
       "32": "gid://shopify/ProductVariant/67989654667358",
@@ -2087,7 +2087,7 @@
     ],
     "color": "Dark Navy",
     "type": "Rock",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989652734046",
       "32": "gid://shopify/ProductVariant/67989652766814",
@@ -2116,7 +2116,7 @@
     ],
     "color": "Indigo",
     "type": "Joggers",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989648474206",
       "32": "gid://shopify/ProductVariant/67989648506974",
@@ -2145,7 +2145,7 @@
     ],
     "color": "Mid Blue",
     "type": "Jazz With Fleece",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989654372446",
       "32": "gid://shopify/ProductVariant/67989654405214",
@@ -2174,7 +2174,7 @@
     ],
     "color": "Tinted Indigo",
     "type": "Joggers",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989648212062",
       "32": "gid://shopify/ProductVariant/67989648244830",
@@ -2203,7 +2203,7 @@
     ],
     "color": "Ice Berg",
     "type": "Hulk",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989653848158",
       "32": "gid://shopify/ProductVariant/67989653880926",
@@ -2232,7 +2232,7 @@
     ],
     "color": "Black",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2295,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989650047070",
       "32": "gid://shopify/ProductVariant/67989650079838",
@@ -2261,7 +2261,7 @@
     ],
     "color": "Off-White",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2195,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989649522782",
       "32": "gid://shopify/ProductVariant/67989649555550",
@@ -2290,7 +2290,7 @@
     ],
     "color": "Coal",
     "type": "Hulk",
-    "price": 2199,
+    "price": 1895,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989653586014",
       "32": "gid://shopify/ProductVariant/67989653618782",
@@ -2319,7 +2319,7 @@
     ],
     "color": "Black",
     "type": "Brawny",
-    "price": 2199,
+    "price": 2195,
     "shopifyVariantIds": {
       "30": "gid://shopify/ProductVariant/67989648998494",
       "32": "gid://shopify/ProductVariant/67989649031262",
